@@ -1,0 +1,10 @@
+# large raw data (download separately, see README)
+data_raw/
+gis/
+*.gdb/
+*.nc
+*.tif
+# python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
