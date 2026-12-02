@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+matplotlib
+geopandas
+pyogrio
+shapely
+pyproj
+xarray
+netcdf4
+rasterio
+scikit-image
