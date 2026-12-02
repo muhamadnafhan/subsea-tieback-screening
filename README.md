@@ -6,7 +6,7 @@ Conceptual screening of undeveloped oil and gas discoveries in the Northern Nort
 
 > **Independent academic project** using public data and assumed parameters. It is a conceptual screening, not an engineering design.
 
-**Interactive dashboard:** https://muhamadnafhan.github.io/subsea-tieback-screening/
+**Interactive dashboard:** https://muhamadnafhan.github.io/subsea-tieback-screening/dashboard.html
 
 ![Study area: candidates, hosts, existing pipelines and routes](outputs/peta_overview.png)
 
