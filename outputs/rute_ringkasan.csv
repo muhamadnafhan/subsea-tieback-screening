@@ -1,0 +1,6 @@
+kandidat,host,garis_lurus_km,rute_km,selisih_pct,crossing_rute,crossing_garis_lurus,depth_maks_m,slope_maks_deg,slope_rata_deg,wd_sodir_m,wd_gebco_m,cost_total
+25/8-23 S (Ringhorne Nord),RINGHORNE,8.2,8.2,-0.5,1,1,128,0.2,0.08,127.0,124.0,27.6
+30/5-3 S (Corvus),OSEBERG C,9.1,9.8,7.3,0,0,115,0.1,0.06,113.0,115.0,25.0
+30/2-5 S (Atlantis),KVITEBJØRN,17.7,19.4,9.8,0,0,190,1.4,0.58,142.1,142.0,53.3
+31/1-2 S (Røver Nord),TROLL C,18.2,20.0,9.7,1,1,347,0.2,0.06,349.0,347.0,79.0
+35/10-7 S (Toppand),TROLL C,22.6,23.2,2.6,2,2,354,0.2,0.09,354.0,352.0,93.5

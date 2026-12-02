@@ -1,0 +1,35 @@
+rank_dasar,dscName,dscCurrentActivityStatus,dscHcType,OE,dist_host_km,wd,host,skor,rank_median,rank_p10,rank_p90,pct_top5
+1,30/2-5 S (Atlantis),Production in clarification phase,GAS/CONDENSATE,11.82,17.7,142.1,KVITEBJØRN,0.87,1.0,1.0,5.0,0.92
+2,30/5-3 S (Corvus),Production likely but unclarified,GAS,5.37,9.1,113.0,OSEBERG C,0.79,3.0,1.0,13.0,0.74
+3,25/8-23 S (Ringhorne Nord),Production likely but unclarified,OIL,5.24,8.2,127.0,RINGHORNE,0.79,4.0,3.0,14.0,0.72
+4,34/10-54 S (Valemon Nord),Production likely but unclarified,GAS/CONDENSATE,4.58,9.0,140.0,GULLFAKS A,0.76,6.0,4.0,16.0,0.48
+5,35/12-2 (Grosbeak),Production in clarification phase,OIL/GAS,16.84,21.0,359.0,GJØA,0.76,8.0,2.0,17.0,0.38
+6,24/6-1 (Peik),Production likely but unclarified,GAS/CONDENSATE,3.15,6.7,122.2,ALVHEIM FPSO,0.76,5.0,2.0,16.0,0.55
+7,34/11-2 S (Nøkken),Production likely but unclarified,GAS,5.59,7.1,261.0,GULLFAKS C,0.72,13.0,6.0,17.0,0.06
+8,25/7-11 S (Norma),Production not evaluated,GAS/CONDENSATE,12.31,19.2,121.5,JOTUN FPSO,0.72,9.0,3.0,24.0,0.23
+9,31/1-2 S (Røver Nord),Production in clarification phase,OIL/GAS,6.92,18.2,349.0,TROLL C,0.71,11.0,3.0,17.0,0.23
+10,35/6-3 S (Ofelia),Production in clarification phase,OIL,7.2,22.8,344.0,GJØA,0.7,12.0,4.0,18.0,0.16
+11,34/4-15 S (Dugong),Production likely but unclarified,OIL,7.39,9.6,332.4,SNORRE B,0.69,15.0,8.0,21.0,0.02
+12,35/10-10 S (Carmen),Production in clarification phase,GAS/CONDENSATE,10.33,28.8,360.0,TROLL C,0.69,14.0,5.0,23.0,0.15
+13,35/10-7 S (Toppand),Production in clarification phase,GAS/CONDENSATE,5.81,22.6,354.0,TROLL C,0.68,15.0,7.0,20.0,0.07
+14,34/6-2 S (Garantiana),Production in clarification phase,OIL,11.08,28.7,385.5,VISUND,0.68,17.0,5.0,27.0,0.13
+15,35/10-15 S (Kjøttkake),Production in clarification phase,OIL/GAS,7.03,26.4,356.7,TROLL C,0.67,16.0,7.0,21.0,0.0
+16,25/7-7 (Busta),Production not evaluated,GAS/CONDENSATE,4.38,13.6,126.0,JOTUN FPSO,0.67,11.0,7.0,24.0,0.02
+17,24/9-14 S (Froskelår),Production likely but unclarified,OIL/GAS,2.07,24.1,119.5,ALVHEIM FPSO,0.64,12.0,6.0,22.0,0.06
+18,25/8-19 S (Iving),Production not evaluated,OIL/GAS,1.8,9.6,126.0,RINGHORNE,0.62,14.0,7.0,26.0,0.03
+19,35/11-27 S (Cuvette),Production in clarification phase,OIL/GAS,5.18,30.3,378.0,GJØA,0.62,21.0,10.0,28.0,0.0
+20,35/10-8 S (Kveikje),Production in clarification phase,OIL/GAS,4.29,31.2,362.0,TROLL C,0.61,22.0,11.0,27.0,0.0
+21,35/11-26 S (Mulder),Production in clarification phase,OIL/GAS,2.14,23.4,356.0,TROLL C,0.6,21.0,11.0,26.0,0.0
+22,34/4-11 (Beta),Production likely but unclarified,OIL,3.43,16.3,375.0,SNORRE B,0.58,23.0,18.0,29.0,0.0
+23,34/12-1 (Afrodite),Production likely but unclarified,GAS/CONDENSATE,7.88,31.1,373.0,KVITEBJØRN,0.57,25.0,19.0,30.0,0.0
+24,35/11-24 S (Swisher),Production in clarification phase,OIL/GAS,1.27,25.0,356.0,TROLL C,0.55,23.0,12.0,30.0,0.0
+25,35/8-3 (Aurora),Production likely but unclarified,GAS,2.12,20.2,373.0,GJØA,0.53,26.0,21.0,30.0,0.0
+26,25/5-5 (Tir),Production not evaluated,OIL,0.76,19.7,122.0,ALVHEIM FPSO,0.51,23.0,10.0,29.0,0.0
+27,24/9-15 S (Froskelår Nordøst),Production not evaluated,OIL,0.71,23.8,119.0,ALVHEIM FPSO,0.49,25.0,11.0,31.0,0.0
+28,24/9-13 (Rumpetroll),Production not evaluated,GAS,1.09,33.0,117.7,ALVHEIM FPSO,0.48,27.0,11.0,31.0,0.0
+29,35/2-1 (Peon),Production likely but unclarified,GAS,27.34,68.4,384.0,GJØA,0.47,30.0,14.0,34.0,0.04
+30,24/9-10 S (Caterpillar),Production not evaluated,OIL,0.69,27.4,118.0,JOTUN FPSO,0.47,27.0,12.0,32.0,0.0
+31,31/1-4 (Ringand),Production not evaluated,OIL/GAS,1.3,22.6,303.0,OSEBERG ØST,0.44,29.0,22.0,31.0,0.0
+32,35/11-18 (Syrah),Production not evaluated,OIL,2.24,33.0,366.0,TROLL C,0.39,32.0,28.0,33.0,0.0
+33,35/11-31 S (F-Sør),Production not evaluated,OIL/GAS,0.58,16.1,344.0,TROLL C,0.39,32.0,26.0,33.0,0.0
+34,35/10-9 (Heisenberg),Production not evaluated,OIL/GAS,0.22,35.1,368.0,GJØA,0.21,34.0,33.0,34.0,0.0

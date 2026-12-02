@@ -1,0 +1,35 @@
+dscName,dscCurrentActivityStatus,dscHcType,OE,oil,gas,kelas,wlbWaterDepth,host,host_type,host_wd,dist_host_km,dist_pipe_km
+24/6-1 (Peik),Production likely but unclarified,GAS/CONDENSATE,3.154,0.446,2.497,5F,122.2,ALVHEIM FPSO,FPSO,125.0,6.7,5.5
+34/11-2 S (Nøkken),Production likely but unclarified,GAS,5.594,1.236,3.319,5F,261.0,GULLFAKS C,CONDEEP 4 SHAFTS,216.0,7.1,6.1
+25/8-23 S (Ringhorne Nord),Production likely but unclarified,OIL,5.237,4.93,0.307,5F,127.0,RINGHORNE,JACKET 4 LEGS,128.5,8.2,1.0
+34/10-54 S (Valemon Nord),Production likely but unclarified,GAS/CONDENSATE,4.583,0.876,3.528,5F+7F,140.0,GULLFAKS A,CONDEEP 4 SHAFTS,133.0,9.0,4.8
+30/5-3 S (Corvus),Production likely but unclarified,GAS,5.37,0.404,4.966,5F,113.0,OSEBERG C,JACKET 8 LEGS,108.0,9.1,6.3
+25/8-19 S (Iving),Production not evaluated,OIL/GAS,1.8,1.4,0.4,7F,126.0,RINGHORNE,JACKET 4 LEGS,128.5,9.6,3.5
+34/4-15 S (Dugong),Production likely but unclarified,OIL,7.392,5.588,1.251,5F,332.4,SNORRE B,SEMISUB STEEL,350.0,9.6,20.1
+25/7-7 (Busta),Production not evaluated,GAS/CONDENSATE,4.38,2.35,2.03,7F,126.0,JOTUN FPSO,FPSO,126.0,13.6,2.7
+35/11-31 S (F-Sør),Production not evaluated,OIL/GAS,0.582,0.268,0.276,7F,0.0,TROLL C,SEMISUB STEEL,339.0,16.1,6.2
+34/4-11 (Beta),Production likely but unclarified,OIL,3.433,3.433,0.0,5F,375.0,SNORRE B,SEMISUB STEEL,350.0,16.3,23.3
+30/2-5 S (Atlantis),Production in clarification phase,GAS/CONDENSATE,11.822000000000001,2.885,7.871,4F+7F,142.1,KVITEBJØRN,JACKET 4 LEGS,190.0,17.7,5.1
+31/1-2 S (Røver Nord),Production in clarification phase,OIL/GAS,6.92,3.073,3.847,4F,349.0,TROLL C,SEMISUB STEEL,339.0,18.2,4.9
+25/7-11 S (Norma),Production not evaluated,GAS/CONDENSATE,12.31,2.67,9.64,7F,121.5,JOTUN FPSO,FPSO,126.0,19.2,9.9
+25/5-5 (Tir),Production not evaluated,OIL,0.763,0.744,0.019,7F,122.0,ALVHEIM FPSO,FPSO,125.0,19.7,5.2
+35/8-3 (Aurora),Production likely but unclarified,GAS,2.123,0.43,1.18,5F,373.0,GJØA,SEMISUB STEEL,360.0,20.2,5.2
+35/12-2 (Grosbeak),Production in clarification phase,OIL/GAS,16.836,8.89,7.946,4F,359.0,GJØA,SEMISUB STEEL,360.0,21.0,7.6
+31/1-4 (Ringand),Production not evaluated,OIL/GAS,1.301,0.448,0.853,7F,303.0,OSEBERG ØST,JACKET 4 LEGS,157.0,22.6,3.9
+35/10-7 S (Toppand),Production in clarification phase,GAS/CONDENSATE,5.81,1.96,3.85,4F,354.0,TROLL C,SEMISUB STEEL,339.0,22.6,2.5
+35/6-3 S (Ofelia),Production in clarification phase,OIL,7.202,3.189,3.257,4F,344.0,GJØA,SEMISUB STEEL,360.0,22.8,4.2
+35/11-26 S (Mulder),Production in clarification phase,OIL/GAS,2.142,1.275,0.867,4F,356.0,TROLL C,SEMISUB STEEL,339.0,23.4,2.3
+24/9-15 S (Froskelår Nordøst),Production not evaluated,OIL,0.71,0.67,0.04,7F,119.0,ALVHEIM FPSO,FPSO,125.0,23.8,18.1
+24/9-14 S (Froskelår),Production likely but unclarified,OIL/GAS,2.071,1.76,0.311,5F,119.5,ALVHEIM FPSO,FPSO,125.0,24.1,13.9
+35/11-24 S (Swisher),Production in clarification phase,OIL/GAS,1.269,0.746,0.523,4F,356.0,TROLL C,SEMISUB STEEL,339.0,25.0,0.0
+35/10-15 S (Kjøttkake),Production in clarification phase,OIL/GAS,7.033,6.366,0.667,4F,356.7,TROLL C,SEMISUB STEEL,339.0,26.4,4.7
+24/9-10 S (Caterpillar),Production not evaluated,OIL,0.69,0.65,0.04,7F,118.0,JOTUN FPSO,FPSO,126.0,27.4,18.6
+34/6-2 S (Garantiana),Production in clarification phase,OIL,11.079,11.079,0.0,4F+5F+7F,385.5,VISUND,SEMISUB STEEL,335.0,28.7,8.7
+35/10-10 S (Carmen),Production in clarification phase,GAS/CONDENSATE,10.328,2.63,6.995,4F,360.0,TROLL C,SEMISUB STEEL,339.0,28.8,0.9
+35/11-27 S (Cuvette),Production in clarification phase,OIL/GAS,5.183999999999999,1.083,3.051,4F+5F,378.0,GJØA,SEMISUB STEEL,360.0,30.3,0.6
+34/12-1 (Afrodite),Production likely but unclarified,GAS/CONDENSATE,7.883,0.768,5.798,5F,373.0,KVITEBJØRN,JACKET 4 LEGS,190.0,31.1,3.0
+35/10-8 S (Kveikje),Production in clarification phase,OIL/GAS,4.293,3.067,1.226,4F,362.0,TROLL C,SEMISUB STEEL,339.0,31.2,6.7
+35/11-18 (Syrah),Production not evaluated,OIL,2.24,1.297,0.597,7F,366.0,TROLL C,SEMISUB STEEL,339.0,33.0,2.7
+24/9-13 (Rumpetroll),Production not evaluated,GAS,1.089,0.019,1.07,7F,117.7,ALVHEIM FPSO,FPSO,125.0,33.0,18.9
+35/10-9 (Heisenberg),Production not evaluated,OIL/GAS,0.218,0.125,0.093,7F,368.0,GJØA,SEMISUB STEEL,360.0,35.1,3.5
+35/2-1 (Peon),Production likely but unclarified,GAS,27.343,0.0,27.343,5F,384.0,GJØA,SEMISUB STEEL,360.0,68.4,29.2
