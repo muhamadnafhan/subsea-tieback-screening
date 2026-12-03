@@ -1,7 +1,5 @@
 # Subsea Tieback Screening: Norwegian Continental Shelf
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhamadnafhan/subsea-tieback-screening/blob/main/TIEBACK_PROJECT.ipynb)
-
 Conceptual screening of undeveloped oil and gas discoveries in the Northern North Sea as **subsea tieback candidates**, with weight-sensitivity analysis and least-cost routing of conceptual flowlines to existing hosts.
 
 > **Independent academic project** using public data and assumed parameters. It is a conceptual screening, not an engineering design.
